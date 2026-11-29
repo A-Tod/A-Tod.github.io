@@ -90,4 +90,4 @@ for f in sorted(glob.glob('product-*.html')):
     done.append((f, len(order) + 1, bool(after)))
 
 for d in done: print(d)
-if len(done) != 11: sys.exit('FAIL expected 11 pages, got %d' % len(done))
+if len(done) != 12: sys.exit('FAIL expected 12 pages, got %d' % len(done))
