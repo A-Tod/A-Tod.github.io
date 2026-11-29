@@ -1,0 +1,19 @@
+name: one-off-wa-ask
+on:
+  push:
+    branches: [pdp/wa-ask]
+    paths: [.github/workflows/one-off-wa-ask.yml]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/wa_ask_size.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add 'product-*.html'
+          git commit -m 'pdp: larger WhatsApp ask line'
+          git push
