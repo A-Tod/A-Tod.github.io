@@ -17,3 +17,4 @@ jobs:
           git add 'product-*.html'
           git commit -m 'pdp: in-space photo first, dimensions drawing last, dims button by price'
           git push
+# rerun 1
