@@ -263,9 +263,23 @@
       'המבצע מסתיים ב-30.11 בחצות. הגופים מיוצרים לפי הזמנה, אספקה עד 14 ימי עסקים.';
   }
 
-  /* ---------- הפעלה ---------- */
+  /* ---------- סיום המבצע ---------- */
+const SALE_END = Date.parse('2026-11-30T23:59:59+02:00');
+function saleEnded(){
+try{ if(new URLSearchParams(location.search).get('bfended') === '1') return true; }catch(_){}
+return Date.now() > SALE_END;
+}
+
+/* ---------- הפעלה ---------- */
   function init(){
-    wireShrink();
+    /* המבצע נגמר: הבאנר בעמוד הדגמים ובלוק המבצע בדף המוצר יורדים מעצמם.
+   טופס ה-10% בפוטר חוזר מעצמו, כי wireLiveSale מסתיר אותו רק כשהמבצע פעיל.
+   בדיקה לפני המועד: להוסיף bfended=1 לכתובת. */
+if(saleEnded()){
+document.querySelectorAll('.bf-hero, .bf-pdp').forEach(el => { el.hidden = true; el.style.display = 'none'; });
+} else {
+wireShrink();
+}
     wireLiveSale();
     wireFilters();
     wireScroll();
