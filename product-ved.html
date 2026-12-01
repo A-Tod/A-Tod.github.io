@@ -32,7 +32,8 @@
 .pdp__3d{display:inline-block;text-decoration:underline;text-underline-offset:4px}
 .pdp__bar{display:none}
 .pdp__pricerow{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:34px}
-.pdp__pricerow .pdp__price{margin:0;padding:0;line-height:1}
+.pdp__buy{align-items:center}
+.pdp__buy .pdp__price{margin:0;padding:0;line-height:1}
 .pdp__dimlink{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-he);font-weight:400;font-size:15px;line-height:1;color:var(--ink);text-decoration:none;border:1px solid rgba(46,37,31,.35);border-radius:100px;padding:9px 14px 9px 16px;background:#fff;transition:background .2s,border-color .2s,color .2s}
 .pdp__dimlink:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 #dims{scroll-margin-top:96px}
@@ -99,24 +100,22 @@
     <div class="pdp__info">
       <div class="pdp__eyebrow">מנורות תליה</div>
       <h1 class="pdp__name">Ved</h1>
-
-      <div class="pdp__blurb"><span>מנורת התקרה Ved מעניקה הארה רכה ונעימה לאזורים כמו שולחנות לילה ומפיצה אור בצורה עדינה שיוצרת אווירה שלווה ומזמינה.</span><span>צורתה הקומפקטית משתלבת בטבעיות בעיצובים מודרניים ומינימליסטיים.</span><span>מנורת תקרה זו מוסיפה אלגנטיות שקטה ותחושת חמימות לחללים אינטימיים.</span></div>
-
-
-      <div class="pdp__pricerow"><div class="pdp__price">₪750</div><a class="pdp__dimlink" href="#dims" data-dimlink><span>מידות הגוף</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10 8v4.5M13.5 8v3M17 8v4.5"/></svg></a></div>
-
+      <div class="pdp__blurb"><span>גוף תאורה שהאור הרך שלו כמו נבלע בשקע התחתון של הבטון.</span></div>
       <div class="pdp__buy">
+        <div class="pdp__price">₪750</div>
+        <button class="pdp__cta" data-add="ved" data-name="Ved"
+                data-price="750" data-img="assets/img/177757_59c6c9a2e8c148779e94d47d0e948d7c.jpg">
+          <span data-cta-label>לקניה</span>
+        </button>
         <div class="qty__box">
           <label class="sr-only" for="qty">כמות</label>
           <button class="qty__btn" data-step="-1" aria-label="הפחתת כמות">−</button>
           <input class="qty__val" id="qty" type="number" value="1" min="1" max="9" inputmode="numeric">
           <button class="qty__btn" data-step="1" aria-label="הוספת כמות">+</button>
         </div>
-        <button class="pdp__cta" data-add="ved" data-name="Ved"
-                data-price="750" data-img="assets/img/177757_59c6c9a2e8c148779e94d47d0e948d7c.jpg">
-          <span data-cta-label>הוספה להזמנה</span>
-        </button>
       </div>
+      <div class="pdp__blurb"><span>גוף הבטון הקומפקטי מפיץ אור עדין כלפי מטה ומוסיף תאורה נעימה לפינות שונות בבית.</span></div>
+      <div class="pdp__pricerow"><a class="pdp__dimlink" href="#dims" data-dimlink><span>מידות הגוף</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10 8v4.5M13.5 8v3M17 8v4.5"/></svg></a></div>
 
       
 <div class="bf bf-pdp">
