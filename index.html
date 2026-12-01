@@ -40,11 +40,12 @@
 .home-picks__dots span{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.22;transition:opacity .2s}
 .home-picks__dots span[data-on]{opacity:.75}
 @media (max-width:560px){
-.home-picks__grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:8px}
-.home-picks__grid>.card{flex:0 0 86%;scroll-snap-align:center;scroll-snap-stop:always}
+.home-picks__grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.home-picks__grid>.card{flex:0 0 calc((100% - 12px) / 2);min-width:0}
+.home-picks__grid>.card:nth-child(odd){scroll-snap-align:start}
 .home-picks__dots{display:flex}
 }
-@media (max-width:760px){</style>
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">דילוג לתוכן הראשי</a>
@@ -110,34 +111,34 @@
   <div class="grid-products home-picks__grid">
       <a class="card" href="product-holo.html">
         <div class="card__media">
-          <img src="assets/img/177757_354dc0e4d98943919682a52fdf119ff0.jpg" alt="Holo — מנורת שולחן מבטון בעבודת יד" loading="lazy">
+          <img src="assets/img/177757_146abf6909e443c8a0be70ec5702cd00.jpg" alt="Holo — גוף תאורה מבטון" loading="lazy">
         </div>
         <div class="card__name">Holo</div>
         <div class="card__price">₪800</div>
       </a>
-      <a class="card" href="product-ved.html">
+      <a class="card" href="product-ilo.html">
         <div class="card__media">
-          <img src="assets/img/177757_634631d9bf624eb4b81cfbc9cfdcac5d.jpg" alt="Ved — מנורת תלייה מבטון בעבודת יד" loading="lazy">
+          <img src="assets/img/177757_a2d1bf35c75d49b786be20aefa484510.jpg" alt="ilo — גוף תאורה מבטון" loading="lazy">
         </div>
-        <div class="card__name">Ved</div>
-        <div class="card__price">₪750</div>
+        <div class="card__name">ilo</div>
+        <div class="card__price">₪700</div>
       </a>
-      <a class="card" href="product-ule.html">
+      <a class="card" href="product-redel.html">
         <div class="card__media">
-          <img src="assets/img/177757_feac0843bf5f4dc2a1db869de6ae960b.jpg" alt="Ule — מנורת תקרה מבטון בעבודת יד" loading="lazy">
+          <img src="assets/img/177757_d634231763124c0ca1b9f9ca850119a0.jpg" alt="Redel — גוף תאורה מבטון" loading="lazy">
         </div>
-        <div class="card__name">Ule</div>
-        <div class="card__price">₪950</div>
-      </a>
-      <a class="card" href="product-opo.html">
-        <div class="card__media">
-          <img src="assets/img/opo-home.jpg" alt="Opo — מנורת קיר מבטון בעבודת יד" loading="lazy">
-        </div>
-        <div class="card__name">Opo</div>
+        <div class="card__name">Redel</div>
         <div class="card__price">₪900</div>
       </a>
+      <a class="card" href="product-qibo.html">
+        <div class="card__media">
+          <img src="assets/img/177757_fbf8bb1ed13b4d9db8b86c8accc06314.jpg" alt="Qibo — גוף תאורה מבטון" loading="lazy">
+        </div>
+        <div class="card__name">Qibo</div>
+        <div class="card__price">₪950</div>
+      </a>
   </div>
-  <div class="home-picks__dots" aria-hidden="true"><span data-on></span><span></span><span></span><span></span></div>
+  <div class="home-picks__dots" aria-hidden="true"><span data-on></span><span></span></div>
   <p class="home-picks__more"><a href="collection.html">לכל הדגמים</a></p>
 </section>
 
@@ -325,11 +326,18 @@
 <script src="assets/js/main.js?v60"></script>
 <script src="assets/js/welcome.js?v1"></script>
 <script>
-(function(){var g=document.querySelector('.home-picks__grid'),d=document.querySelectorAll('.home-picks__dots span');if(!g||!d.length)return;
-var cards=g.children,raf=0;function upd(){raf=0;var gr=g.getBoundingClientRect(),c=gr.left+gr.width/2,best=0,bd=1e9;
-for(var i=0;i<cards.length;i++){var r=cards[i].getBoundingClientRect(),x=Math.abs(r.left+r.width/2-c);if(x<bd){bd=x;best=i}}
-for(var j=0;j<d.length;j++){if(j===best)d[j].setAttribute('data-on','');else d[j].removeAttribute('data-on')}}
-g.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(upd)},{passive:true});})();
+(() => {
+  const grid = document.querySelector('.home-picks__grid');
+  const pages = grid.querySelectorAll('.card:nth-child(odd)');
+  const dots = document.querySelectorAll('.home-picks__dots span');
+
+  grid.addEventListener('scroll', () => {
+    const edge = grid.getBoundingClientRect().right;
+    const firstDistance = Math.abs(pages[0].getBoundingClientRect().right - edge);
+    const secondDistance = Math.abs(pages[1].getBoundingClientRect().right - edge);
+    dots.forEach((dot, index) => dot.toggleAttribute('data-on', index === Number(secondDistance < firstDistance)));
+  }, { passive: true });
+})();
 </script>
 </body>
 </html>
