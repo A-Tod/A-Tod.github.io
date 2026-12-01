@@ -40,9 +40,8 @@
 .home-picks__dots span{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.22;transition:opacity .2s}
 .home-picks__dots span[data-on]{opacity:.75}
 @media (max-width:560px){
-.home-picks__grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.home-picks__grid>.card{flex:0 0 calc((100% - 12px) / 2);min-width:0}
-.home-picks__grid>.card:nth-child(odd){scroll-snap-align:start}
+.home-picks__grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:8px}
+.home-picks__grid>.card{flex:0 0 86%;scroll-snap-align:center;scroll-snap-stop:always}
 .home-picks__dots{display:flex}
 }
 </style>
@@ -138,7 +137,7 @@
         <div class="card__price">₪900</div>
       </a>
   </div>
-  <div class="home-picks__dots" aria-hidden="true"><span data-on></span><span></span></div>
+  <div class="home-picks__dots" aria-hidden="true"><span data-on></span><span></span><span></span><span></span></div>
   <p class="home-picks__more"><a href="collection.html">לכל הדגמים</a></p>
 </section>
 
@@ -326,18 +325,11 @@
 <script src="assets/js/main.js?v60"></script>
 <script src="assets/js/welcome.js?v1"></script>
 <script>
-(() => {
-  const grid = document.querySelector('.home-picks__grid');
-  const pages = grid.querySelectorAll('.card:nth-child(odd)');
-  const dots = document.querySelectorAll('.home-picks__dots span');
-
-  grid.addEventListener('scroll', () => {
-    const edge = grid.getBoundingClientRect().right;
-    const firstDistance = Math.abs(pages[0].getBoundingClientRect().right - edge);
-    const secondDistance = Math.abs(pages[1].getBoundingClientRect().right - edge);
-    dots.forEach((dot, index) => dot.toggleAttribute('data-on', index === Number(secondDistance < firstDistance)));
-  }, { passive: true });
-})();
+(function(){var g=document.querySelector('.home-picks__grid'),d=document.querySelectorAll('.home-picks__dots span');if(!g||!d.length)return;
+var cards=g.children,raf=0;function upd(){raf=0;var gr=g.getBoundingClientRect(),c=gr.left+gr.width/2,best=0,bd=1e9;
+for(var i=0;i<cards.length;i++){var r=cards[i].getBoundingClientRect(),x=Math.abs(r.left+r.width/2-c);if(x<bd){bd=x;best=i}}
+for(var j=0;j<d.length;j++){if(j===best)d[j].setAttribute('data-on','');else d[j].removeAttribute('data-on')}}
+g.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(upd)},{passive:true});})();
 </script>
 </body>
 </html>
