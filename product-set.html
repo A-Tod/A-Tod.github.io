@@ -58,6 +58,21 @@
 .pdp__purchase-layout .qty__val{width:20px}
 .pdp__purchase-layout .pdp__cta{min-width:0;padding-inline:8px}
 }
+.ved-fold-toggle{display:none}
+@media(max-width:860px){
+.ved-fold-heading{display:none}
+.ved-fold-toggle{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 0;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}
+.ved-fold-toggle span::before{content:"+"}
+.ved-fold-toggle[aria-expanded="true"] span::before{content:"−"}
+.ved-fold-toggle[aria-expanded="false"] + .ved-fold-body{display:none}
+}
+@media(max-width:860px){
+.pdp__full-description > summary{display:inline-flex;align-items:center;gap:6px;list-style:none;cursor:pointer}
+.pdp__full-description > summary::-webkit-details-marker{display:none}
+.pdp__full-description > summary span{display:none}
+.pdp__full-description > summary::before{content:"+"}
+.pdp__full-description[open] > summary::before{content:"−"}
+}
 </style>
 </head>
 <body>
@@ -179,7 +194,9 @@
   <div class="detail">
     <div class="wrap detail__grid">
       <div>
-        <h2>מפרט</h2>
+        <h2 class="ved-fold-heading">מפרט</h2>
+        <button type="button" class="ved-fold-toggle" aria-expanded="false" aria-controls="ved-fold-1"><span aria-hidden="true"></span>מפרט</button>
+        <div class="ved-fold-body" id="ved-fold-1">
         <div class="drow"><span>קוטר</span><span class="num">230 מ&quot;מ</span></div>
         <div class="drow"><span>גובה</span><span class="num">165 מ&quot;מ</span></div>
         <div class="drow"><span>אורך כבל</span><span class="num">1500 מ&quot;מ</span></div>
@@ -187,20 +204,27 @@
         <div class="drow"><span>סוג נורה</span><span class="num">E27 LED</span></div>
         <div class="drow"><span>מתח חשמל</span><span class="num">230V</span></div>
         <a class="detail__link" href="dining-lamp.html">המדריך: מנורה לפינת אוכל</a>
+        </div>
       </div>
       <div>
-        <h2>משלוח ואספקה</h2>
+        <h2 class="ved-fold-heading">משלוח ואספקה</h2>
+        <button type="button" class="ved-fold-toggle" aria-expanded="false" aria-controls="ved-fold-2"><span aria-hidden="true"></span>משלוח ואספקה</button>
+        <div class="ved-fold-body" id="ved-fold-2">
         <div class="drow"><span>זמן אספקה</span><span>עד 14 ימי עסקים</span></div>
         <div class="drow"><span>עלות משלוח</span><span>₪50</span></div>
         <div class="drow"><span>משני פריטים</span><span>חינם</span></div>
         <div class="drow"><span>אחריות</span><span>חצי שנה על סדקים</span></div>
         <p class="detail__note">ניתן לבטל עסקה ולהחזיר מוצר תוך 14 יום ממועד קבלת המוצר, בהתאם לחוק הגנת הצרכן. פרטים מלאים ב<a href="shipping-returns.html">מדיניות המשלוחים</a>.</p>
+        </div>
       </div>
       <div>
-        <h2>החומר</h2>
+        <h2 class="ved-fold-heading">החומר</h2>
+        <button type="button" class="ved-fold-toggle" aria-expanded="false" aria-controls="ved-fold-3"><span aria-hidden="true"></span>החומר</button>
+        <div class="ved-fold-body" id="ved-fold-3">
         <p>כל גוף תאורה נוצק ביד בסטודיו. צמנט, אגרגט ומים נמדדים בכמויות מדויקות, נמזגים לתבנית סביב ליבה מרכזית, ועוברים רידוד לשחרור בועות אוויר.</p>
         <p>הבטון דורש זמן ולא ניתן לזרז אותו. גוון, מרקם וסימני יציקה משתנים מפריט לפריט — אין שניים זהים.</p>
         <a class="detail__link" href="studio.html">לתהליך היצירה המלא</a>
+        </div>
       </div>
     </div>
   </div>
@@ -391,6 +415,13 @@ tr.addEventListener('scroll',q,{passive:true});
 window.addEventListener('resize',q);
 upd();
 })();
+</script>
+<script>
+document.querySelectorAll('.ved-fold-toggle').forEach(button => {
+  button.addEventListener('click', () => {
+    button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') === 'false'));
+  });
+});
 </script>
 </body>
 </html>
