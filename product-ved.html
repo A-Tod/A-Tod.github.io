@@ -66,6 +66,13 @@
 .ved-fold-toggle[aria-expanded="true"] span::before{content:"−"}
 .ved-fold-toggle[aria-expanded="false"] + .ved-fold-body{display:none}
 }
+@media(max-width:860px){
+.pdp__full-description > summary{display:inline-flex;align-items:center;gap:6px;list-style:none;cursor:pointer}
+.pdp__full-description > summary::-webkit-details-marker{display:none}
+.pdp__full-description > summary span{display:none}
+.pdp__full-description > summary::before{content:"+"}
+.pdp__full-description[open] > summary::before{content:"−"}
+}
 </style>
 </head>
 <body>
@@ -214,10 +221,13 @@
         </div>
       </div>
       <div>
-        <h2>החומר</h2>
+        <h2 class="ved-fold-heading">החומר</h2>
+        <button type="button" class="ved-fold-toggle" aria-expanded="false" aria-controls="ved-fold-material"><span aria-hidden="true"></span>החומר</button>
+        <div class="ved-fold-body" id="ved-fold-material">
         <p>כל גוף תאורה נוצק ביד בסטודיו. צמנט, אגרגט ומים נמדדים בכמויות מדויקות, נמזגים לתבנית סביב ליבה מרכזית, ועוברים רידוד לשחרור בועות אוויר.</p>
         <p>הבטון דורש זמן ולא ניתן לזרז אותו. גוון, מרקם וסימני יציקה משתנים מפריט לפריט — אין שניים זהים.</p>
         <a class="detail__link" href="studio.html">לתהליך היצירה המלא</a>
+        </div>
       </div>
     </div>
   </div>
