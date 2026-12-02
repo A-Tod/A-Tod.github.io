@@ -49,6 +49,15 @@
 .pdp__barfill{position:absolute;top:0;bottom:0;inset-inline-start:0;width:0;background:var(--ink)}
 .pdp__3d{margin-top:18px;padding-inline:var(--gutter)}
 }
+@media(max-width:860px){
+.pdp__purchase-layout{display:flex;flex-direction:column}
+.pdp__purchase-layout>.pdp__full-description{order:-1}
+.pdp__purchase-summary{display:none}
+.pdp__purchase-layout .qty__box{height:var(--buy-h);padding-inline:3px;gap:0}
+.pdp__purchase-layout .qty__btn{width:24px}
+.pdp__purchase-layout .qty__val{width:20px}
+.pdp__purchase-layout .pdp__cta{min-width:0;padding-inline:8px}
+}
 </style>
 </head>
 <body>
@@ -100,6 +109,7 @@
     <div class="pdp__info">
       <h1 class="pdp__name">Odd</h1>
       <div class="pdp__blurb"><span>מנורת תלייה שמאירה את האי באור אחיד ומלווה את העבודה במטבח.</span></div>
+      <div class="pdp__purchase-layout">
       <div class="pdp__buy">
         <div class="pdp__price">₪950</div>
         <button class="pdp__cta" data-add="odd" data-name="Odd"
@@ -113,11 +123,12 @@
           <button class="qty__btn" data-step="1" aria-label="הוספת כמות">+</button>
         </div>
       </div>
-      <div class="pdp__blurb"><span>המבנה הרחב מתאים גם מעל מזנון או פינת אוכל.</span></div>
+      <div class="pdp__blurb pdp__purchase-summary"><span>המבנה הרחב מתאים גם מעל מזנון או פינת אוכל.</span></div>
       <details class="pdp__full-description">
         <summary class="pdp__more">עוד <span aria-hidden="true">+</span></summary>
         <div class="pdp__rest"><span>Odd היא מנורת תקרה תלויה המפיצה אור רך ואחיד המתפזר בנוחות ברחבי החלל.</span><span>העיצוב הרחב שלה הופך אותה למתאימה במיוחד להצבה מעל איי מטבח, מזנונים או אזורי אוכל.</span><span>האור שהיא יוצרת חמים ומזמין, ותורם לאווירה נעימה ברגעים של היומיום.</span><span>צורתה הנקייה משתלבת בטבעיות בעיצובים מודרניים ומינימליסטיים.</span><span>מנורה זו מביאה שילוב של פונקציונליות ויופי רגוע לכל חלל שבו היא תלויה.</span></div>
       </details>
+      </div>
       <div class="pdp__pricerow"><a class="pdp__dimlink" href="#dims" data-dimlink><span>מידות הגוף</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10 8v4.5M13.5 8v3M17 8v4.5"/></svg></a></div>
 
       

@@ -49,6 +49,15 @@
 .pdp__barfill{position:absolute;top:0;bottom:0;inset-inline-start:0;width:0;background:var(--ink)}
 .pdp__3d{margin-top:18px;padding-inline:var(--gutter)}
 }
+@media(max-width:860px){
+.pdp__purchase-layout{display:flex;flex-direction:column}
+.pdp__purchase-layout>.pdp__full-description{order:-1}
+.pdp__purchase-summary{display:none}
+.pdp__purchase-layout .qty__box{height:var(--buy-h);padding-inline:3px;gap:0}
+.pdp__purchase-layout .qty__btn{width:24px}
+.pdp__purchase-layout .qty__val{width:20px}
+.pdp__purchase-layout .pdp__cta{min-width:0;padding-inline:8px}
+}
 </style>
 </head>
 <body>
@@ -100,6 +109,7 @@
     <div class="pdp__info">
       <h1 class="pdp__name">ilo</h1>
       <div class="pdp__blurb"><span>מנורת שולחן שמפזרת אור רך וחמים סביב הבסיס.</span></div>
+      <div class="pdp__purchase-layout">
       <div class="pdp__buy">
         <div class="pdp__price">₪700</div>
         <button class="pdp__cta" data-add="ilo" data-name="ilo"
@@ -113,11 +123,12 @@
           <button class="qty__btn" data-step="1" aria-label="הוספת כמות">+</button>
         </div>
       </div>
-      <div class="pdp__blurb"><span>האור מתפזר בעדינות סביב הגוף ויוצר תאורת אווירה בחלל הסמוך.</span></div>
+      <div class="pdp__blurb pdp__purchase-summary"><span>האור מתפזר בעדינות סביב הגוף ויוצר תאורת אווירה בחלל הסמוך.</span></div>
       <details class="pdp__full-description">
         <summary class="pdp__more">עוד <span aria-hidden="true">+</span></summary>
         <div class="pdp__rest"><span>מנורת ilo פולטת אור רך ומפוזר המתפזר בעדינות סביב.</span><span>היא מעוצבת למילוי החלל הסמוך בזוהר חמים מבלי להאיר כלפי מעלה.</span><span>איזון האור יוצר אווירה רגועה וחמימה בחדר.</span><span>צורתה הקומפקטית הופכת אותה למתאימה במיוחד לשולחנות עבודה, מדפים או שידות לילה.</span><span>המנורה מוסיפה תחושת חמימות ואינטימיות באמצעות תאורה עדינה מהצדדים.</span></div>
       </details>
+      </div>
       <div class="pdp__pricerow"><a class="pdp__dimlink" href="#dims" data-dimlink><span>מידות הגוף</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10 8v4.5M13.5 8v3M17 8v4.5"/></svg></a></div>
 
       

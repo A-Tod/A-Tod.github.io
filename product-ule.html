@@ -49,6 +49,15 @@
 .pdp__barfill{position:absolute;top:0;bottom:0;inset-inline-start:0;width:0;background:var(--ink)}
 .pdp__3d{margin-top:18px;padding-inline:var(--gutter)}
 }
+@media(max-width:860px){
+.pdp__purchase-layout{display:flex;flex-direction:column}
+.pdp__purchase-layout>.pdp__full-description{order:-1}
+.pdp__purchase-summary{display:none}
+.pdp__purchase-layout .qty__box{height:var(--buy-h);padding-inline:3px;gap:0}
+.pdp__purchase-layout .qty__btn{width:24px}
+.pdp__purchase-layout .qty__val{width:20px}
+.pdp__purchase-layout .pdp__cta{min-width:0;padding-inline:8px}
+}
 </style>
 </head>
 <body>
@@ -100,6 +109,7 @@
     <div class="pdp__info">
       <h1 class="pdp__name">Ule</h1>
       <div class="pdp__blurb"><span>מנורת תקרה שמפזרת את האור בזווית רחבה.</span></div>
+      <div class="pdp__purchase-layout">
       <div class="pdp__buy">
         <div class="pdp__price">₪950</div>
         <button class="pdp__cta" data-add="ule" data-name="Ule"
@@ -113,11 +123,12 @@
           <button class="qty__btn" data-step="1" aria-label="הוספת כמות">+</button>
         </div>
       </div>
-      <div class="pdp__blurb"><span>גוף הבטון הגלילי מעניק לתקרה מראה נקי ומאיר את האזור שמתחתיו.</span></div>
+      <div class="pdp__blurb pdp__purchase-summary"><span>גוף הבטון הגלילי מעניק לתקרה מראה נקי ומאיר את האזור שמתחתיו.</span></div>
       <details class="pdp__full-description">
         <summary class="pdp__more">עוד <span aria-hidden="true">+</span></summary>
         <div class="pdp__rest"><span>מנורת התקרה Ule מביאה איתה נוכחות נקייה ומדויקת המשלבת עוצמה גולמית עם עיצוב מעודן. המבנה הצילינדרי שלה יוצר מוקד תאורה ישיר וממוקד המדגיש אלמנטים נבחרים בחלל. בזכות הזווית המתוחכמת של בסיס המנורה, היא מעניקה כיווניות ייחודית ותחושת תנועה, מה שהופך אותה לפתרון אידיאלי עבור מסדרונות, מטבחים או מעל דלפקים.</span><span>ה-Ule מוסיפה אופי תעשייתי ומודרני, תוך שמירה על אלגנטיות שקטה שמשתלבת בכל חדר בטבעיות.</span></div>
       </details>
+      </div>
       <div class="pdp__pricerow"><a class="pdp__dimlink" href="#dims" data-dimlink><span>מידות הגוף</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6.5 8v3M10 8v4.5M13.5 8v3M17 8v4.5"/></svg></a></div>
 
       
