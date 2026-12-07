@@ -274,9 +274,9 @@ ul{padding:0;list-style:none}
 .footer__grid>*{direction:rtl;text-align:right}
 .footer__h{
   font-family:var(--f-he);font-weight:200;font-size:34px;line-height:1.4;
-  margin-bottom:22px;
+  margin-bottom:14px;
 }
-.footer__list{display:grid;gap:14px}
+.footer__list{display:grid;gap:6px}
 .footer__list a,.footer__list span{
   font-family:var(--f-he);font-weight:200;font-size:15px;line-height:1.4;
 }
@@ -919,7 +919,9 @@ h1,h2,h3,.hero__title,.pagehead h1,.home-picks__h{text-wrap:balance}
 .legal p,.pagehead p,.story__body p,.pdp__blurb{text-wrap:pretty}
 .card__price,.pdp__price,.drow span,.pdp__meta,.sum__row span{font-variant-numeric:tabular-nums}
 @media (max-width:760px){
-  .footer__list a,.footer__list button,.more,.home-picks__more a{display:inline-flex;align-items:center;min-height:40px}
+  .more,.home-picks__more a{display:inline-flex;align-items:center;min-height:40px}
+  .footer__list{gap:0}
+  .footer__list a,.footer__list button{display:inline-flex;align-items:center;min-height:36px}
 }
 
 @media(max-width:860px){
