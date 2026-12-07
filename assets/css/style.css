@@ -8,7 +8,7 @@
   --ink:            #000000;
   --ink-soft:       #282828;   /* ניווט, שמות מוצרים */
   --ink-warm:       #000000;   /* ניוזלטר */
-  --ink-navy:       #000000;   /* פס אמון, "על זמני" */
+  --ink-navy:       #4A4A4A;   /* פס אמון, "על זמני" */
   --white:          #FFFFFF;
   --header-bg:      #FFFFFE;
   --footer-bg:      #A9A8AD;
@@ -235,7 +235,7 @@ ul{padding:0;list-style:none}
   font-family:var(--f-he);font-weight:200;font-size:18px;line-height:1.4;
 }
 .story--navy .story__title,.story--navy .story__text,.story--navy .story__lead{color:var(--ink-navy)}
-.story--navy .story__title{color:var(--ink)}
+.story--navy .story__title{color:var(--ink-navy)}
 .story--center{text-align:center}
 
 .more{
