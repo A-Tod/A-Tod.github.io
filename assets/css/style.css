@@ -7,21 +7,21 @@
   /* --- צבעים --- */
   --ink:            #000000;
   --ink-soft:       #282828;   /* ניווט, שמות מוצרים */
-  --ink-warm:       #2E251F;   /* ניוזלטר */
-  --ink-navy:       #0C0145;   /* פס אמון, "על זמני" */
+  --ink-warm:       #000000;   /* ניוזלטר */
+  --ink-navy:       #000000;   /* פס אמון, "על זמני" */
   --white:          #FFFFFF;
   --header-bg:      #FFFFFE;
-  --footer-bg:      #999999;
+  --footer-bg:      #A9A8AD;
   --sand:           #E6DECA;   /* פס אמון */
-  --blush:          #F6EBE4;   /* שדה ניוזלטר */
+  --blush:          #E6DECA;   /* שדה ניוזלטר */
   --hairline:       rgba(0,0,0,.14);
   --brass:          #8A6A34;   /* קווי המידות בלבד */
 
   /* --- טיפוגרפיה --- */
   --f-he:   'Heebo', system-ui, sans-serif;      /* היה heebo-v2 */
-  --f-ui:   'Assistant', system-ui, sans-serif;  /* היה assistant-v2 */
+  --f-ui:   'Heebo', system-ui, sans-serif;  /* היה assistant-v2 */
   --f-lat:  'Jost', 'Futura', system-ui, sans-serif; /* מחליף futura-lt-w01-book */
-  --f-ser:  'Cormorant Garamond', Georgia, serif;  /* קרדיט המעצב בלבד */
+  --f-ser:  'Heebo', system-ui, sans-serif;  /* קרדיט המעצב בלבד */
 
   /* --- מידות --- */
   --wrap:      1280px;
