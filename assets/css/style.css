@@ -553,7 +553,7 @@ ul{padding:0;list-style:none}
 
 .dims{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s var(--ease)}
 .dims[data-on]{opacity:1}
-/* dims--fit: במובייל השקופית חתוכה ל־2:3, אז שכבת המידות נצמדת לתמונה המלאה (כרגע רק ב־Holo) */
+/* dims--fit: במובייל השקופית חתוכה ל־2:3, אז שכבת המידות נצמדת לתמונה המלאה (Holo, Set) */
 @media (max-width:960px){
 .pdp__track>.pdp__stage:has(.dims--fit){container-type:size}
 .pdp__track>.pdp__stage .dims--fit{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100cqw,calc(100cqh * var(--ar,.6667)));height:max(100cqh,calc(100cqw / var(--ar,.6667)))}
