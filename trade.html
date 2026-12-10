@@ -70,65 +70,51 @@
 </header>
 <main id="main">
 <style>
-.tr-intro{max-width:640px;margin:0 auto;text-align:center;font-family:var(--f-he);font-weight:300;font-size:17px;line-height:1.7}
-.tr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 48px;max-width:880px;margin:56px auto 0}
-.tr-item{border-top:1px solid var(--ink);padding-top:16px}
-.tr-item h2{font-family:var(--f-he);font-weight:400;font-size:20px;margin-bottom:8px}
+.tr-hero{position:relative;height:clamp(340px,62vh,620px);overflow:hidden}
+.tr-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.tr-hero__txt{position:absolute;inset:auto 0 0 0;padding:48px max(5vw,20px);background:linear-gradient(transparent,rgba(0,0,0,.45));color:#fff;text-align:right}
+.tr-hero__txt h1{font-family:var(--f-he);font-weight:300;font-size:clamp(32px,4.4vw,52px);line-height:1.1}
+.tr-hero__txt p{font-family:var(--f-lat);font-weight:300;font-size:16px;margin-top:8px;letter-spacing:.02em}
+.tr-intro{max-width:660px;margin:64px auto 0;text-align:center;font-family:var(--f-he);font-weight:300;font-size:18px;line-height:1.75}
+.tr-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1100px;margin:80px auto 0}
+.tr-split img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.tr-list{display:flex;flex-direction:column;gap:26px}
+.tr-item{border-top:1px solid var(--ink);padding-top:14px}
+.tr-item h2{font-family:var(--f-he);font-weight:400;font-size:20px;margin-bottom:6px}
 .tr-item p{font-family:var(--f-he);font-weight:300;font-size:15px;line-height:1.65}
-.tr-files{max-width:880px;margin:72px auto 0}
-.tr-files h2{font-family:var(--f-he);font-weight:300;font-size:30px;text-align:center;margin-bottom:8px}
-.tr-files>p{text-align:center;font-family:var(--f-he);font-weight:300;font-size:15px;margin-bottom:24px}
-.tr-table{width:100%;border-collapse:collapse;font-family:var(--f-he);font-size:15px}
-.tr-table th{font-weight:500;text-align:right;padding:10px 8px;border-bottom:1px solid var(--ink)}
-.tr-table td{font-weight:300;padding:12px 8px;border-bottom:1px solid rgba(0,0,0,.15)}
-.tr-table td:first-child a{font-family:var(--f-lat);font-weight:400}
-.tr-table td a{text-decoration:underline;text-underline-offset:3px}
-.tr-soon{color:#4A4A4A}
-.tr-cta{max-width:420px;margin:64px auto 90px;text-align:center}
+.tr-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1100px;margin:80px auto 0}
+.tr-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.tr-cta{max-width:460px;margin:72px auto 96px;text-align:center}
+.tr-cta h2{font-family:var(--f-he);font-weight:300;font-size:30px;margin-bottom:22px}
 .tr-cta p{font-family:var(--f-he);font-weight:300;font-size:15px;margin-top:14px}
-@media(max-width:700px){.tr-grid{grid-template-columns:1fr;gap:26px}.tr-table th:nth-child(2),.tr-table td:nth-child(2){display:none}}
+@media(max-width:760px){.tr-split{grid-template-columns:1fr}.tr-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-strip img:nth-child(3){display:none}}
 </style>
-<div class="wrap"><nav class="crumbs" aria-label="מיקום"><a href="index.html">בית</a><span>›</span>למעצבים ואדריכלים</nav></div>
+  <section class="tr-hero">
+    <img src="assets/img/177757_5a6d1065244d49da8a04096cdda23048.jpg" alt="גוף תלייה של A-Tod מעל שולחן בסלון">
+    <div class="tr-hero__txt"><h1>למעצבים ואדריכלים</h1><p>Concrete that glows. Define Your Light</p></div>
+  </section>
   <div class="wrap">
-    <header class="pagehead">
-      <h1>למעצבים ואדריכלים</h1>
-    </header>
     <p class="tr-intro">גופי התאורה של A-Tod נוצקים בסטודיו מאותה תבנית לכל דגם, כך ששורה של גופים יוצאת באותה צורה ובאותן מידות. אנחנו עובדים ישירות עם מעצבי פנים ואדריכלים על פרויקטים פרטיים ומסחריים.</p>
 
-    <div class="tr-grid">
-      <div class="tr-item"><h2>מחיר מקצועי</h2><p>מחיר מיוחד לאנשי מקצוע על כל 12 הדגמים, בלי מינימום הזמנה. משלוח חינם משני גופים.</p></div>
-      <div class="tr-item"><h2>מודלי תלת־ממד</h2><p>מודל לכל דגם, במידות האמיתיות של הגוף, להורדה ישירה מהטבלה למטה.</p></div>
-      <div class="tr-item"><h2>משפחות Revit</h2><p>משפחה לכל דגם, מוכנה לשילוב בתוכניות ובהדמיות של הפרויקט.</p></div>
-      <div class="tr-item"><h2>כרטיס מפרט</h2><p>דף PDF לכל דגם: מידות, משקל, אורך כבל, סוג נורה וזמן אספקה.</p></div>
+    <div class="tr-split">
+      <img src="assets/img/177757_1d8c292b62a9425b87811ed5aa31c096.jpg" alt="גוף תלייה של A-Tod מעל שולחן" loading="lazy">
+      <div class="tr-list">
+        <div class="tr-item"><h2>מחיר מקצועי</h2><p>מחיר מיוחד לאנשי מקצוע על כל הקולקציה, בלי מינימום הזמנה. משלוח חינם משני גופים.</p></div>
+        <div class="tr-item"><h2>קבצים לתכנון</h2><p>מודלי תלת־ממד, משפחות Revit וכרטיס מפרט לכל דגם, במידות האמיתיות של הגוף.</p></div>
+        <div class="tr-item"><h2>עבודה ישירה מול הסטודיו</h2><p>זמני אספקה, כמויות ושאלות על הפרויקט, מול רועי, בלי מתווכים.</p></div>
+      </div>
     </div>
 
-    <section class="tr-files" aria-labelledby="tr-files-h">
-      <h2 id="tr-files-h">קבצים לפי דגם</h2>
-      <p>משפחות Revit וכרטיסי מפרט נשלחים בוואטסאפ לפי בקשה.</p>
-      <div class="scroll">
-      <table class="tr-table">
-        <thead><tr><th>דגם</th><th>סוג</th><th>תלת־ממד</th><th>Revit</th><th>מפרט</th></tr></thead>
-        <tbody>
-        <tr><td><a href="product-holo.html">Holo</a></td><td>מנורת שולחן</td><td><a href="assets/3d/holo.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-ilo.html">Ilo</a></td><td>מנורת שולחן</td><td><a href="assets/3d/ilo.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-redel.html">Redel</a></td><td>מנורת שולחן</td><td><a href="assets/3d/redel.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-qibo.html">Qibo</a></td><td>מנורת שולחן</td><td><a href="assets/3d/qibo.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-set.html">Set</a></td><td>מנורת תלייה</td><td><a href="assets/3d/set.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-odd.html">Odd</a></td><td>מנורת תלייה</td><td><a href="assets/3d/odd.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-ved.html">Ved</a></td><td>מנורת תלייה</td><td><a href="assets/3d/ved.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-opeq.html">Opeq</a></td><td>מנורת תלייה</td><td><a href="assets/3d/opeq.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-opo.html">Opo</a></td><td>מנורת קיר</td><td><a href="assets/3d/opo.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-opi.html">Opi</a></td><td>מנורת קיר</td><td><a href="assets/3d/opi.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-ule.html">Ule</a></td><td>צמוד תקרה</td><td><a href="assets/3d/ule.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        <tr><td><a href="product-loe.html">Loe</a></td><td>צמוד תקרה</td><td><a href="assets/3d/loe.glb" download>GLB</a></td><td class="tr-soon">בוואטסאפ</td><td class="tr-soon">בוואטסאפ</td></tr>
-        </tbody>
-      </table>
-      </div>
-    </section>
+    <div class="tr-strip">
+      <img src="assets/img/177757_a76aa7a161654aa9b3e5085a1b84a4ed.jpg" alt="מנורת קיר של A-Tod ליד מיטה" loading="lazy">
+      <img src="assets/img/177757_9b4ca599075d4f0091715e4028cae190.jpg" alt="גוף תלייה של A-Tod במטבח" loading="lazy">
+      <img src="assets/img/177757_20f50f13039a4266ab16fe1270b93765.jpg" alt="מנורת קיר של A-Tod בכניסה" loading="lazy">
+    </div>
 
     <div class="tr-cta">
+      <h2>מתחילים פרויקט?</h2>
       <a class="btn-primary" href="https://wa.me/972504922482?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%A6%D7%91/%D7%AA%20%D7%A4%D7%A0%D7%99%D7%9D%20%D7%90%D7%95%20%D7%90%D7%93%D7%A8%D7%99%D7%9B%D7%9C/%D7%99%D7%AA%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98" target="_blank" rel="noopener">לפרטים על מחיר מקצועי בוואטסאפ</a>
-      <p>מחיר, זמני אספקה ושאלות על הפרויקט, ישירות מול רועי.</p>
+      <p>הקבצים לתכנון נשלחים בוואטסאפ לפי בקשה.</p>
     </div>
   </div>
 </main>
