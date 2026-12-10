@@ -82,12 +82,22 @@
 .tr-item{border-top:1px solid var(--ink);padding-top:14px}
 .tr-item h2{font-family:var(--f-he);font-weight:400;font-size:20px;margin-bottom:6px}
 .tr-item p{font-family:var(--f-he);font-weight:300;font-size:15px;line-height:1.65}
+.tr-steps{max-width:1100px;margin:88px auto 0}
+.tr-steps>h2{font-family:var(--f-he);font-weight:300;font-size:30px;text-align:center;margin-bottom:32px}
+.tr-steps ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.tr-steps li{border-top:1px solid var(--ink);padding-top:14px}
+.tr-steps .n{display:block;font-family:var(--f-lat);font-weight:300;font-size:28px;margin-bottom:6px}
+.tr-steps h3{font-family:var(--f-he);font-weight:400;font-size:18px;margin-bottom:6px}
+.tr-steps p{font-family:var(--f-he);font-weight:300;font-size:15px;line-height:1.65}
+.tr-custom{max-width:660px;margin:56px auto 0;text-align:center}
+.tr-custom h2{font-family:var(--f-he);font-weight:400;font-size:20px;margin-bottom:8px}
+.tr-custom p{font-family:var(--f-he);font-weight:300;font-size:16px;line-height:1.7}
 .tr-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1100px;margin:80px auto 0}
 .tr-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .tr-cta{max-width:460px;margin:72px auto 96px;text-align:center}
 .tr-cta h2{font-family:var(--f-he);font-weight:300;font-size:30px;margin-bottom:22px}
 .tr-cta p{font-family:var(--f-he);font-weight:300;font-size:15px;margin-top:14px}
-@media(max-width:760px){.tr-split{grid-template-columns:1fr}.tr-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-strip img:nth-child(3){display:none}}
+@media(max-width:760px){.tr-steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-split{grid-template-columns:1fr}.tr-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-strip img:nth-child(3){display:none}}
 </style>
   <section class="tr-hero">
     <img src="assets/img/177757_5a6d1065244d49da8a04096cdda23048.jpg" alt="גוף תלייה של A-Tod מעל שולחן בסלון">
@@ -103,6 +113,22 @@
         <div class="tr-item"><h2>קבצים לתכנון</h2><p>מודלי תלת־ממד, משפחות Revit וכרטיס מפרט לכל דגם, במידות האמיתיות של הגוף.</p></div>
         <div class="tr-item"><h2>עבודה ישירה מול הסטודיו</h2><p>זמני אספקה, כמויות ושאלות על הפרויקט, מול רועי, בלי מתווכים.</p></div>
       </div>
+    </div>
+
+
+    <section class="tr-steps" aria-labelledby="tr-steps-h">
+      <h2 id="tr-steps-h">איך עובדים</h2>
+      <ol>
+        <li><span class="n">01</span><h3>פנייה</h3><p>שולחים בוואטסאפ את הפרויקט, את הדגמים ואת הכמויות.</p></li>
+        <li><span class="n">02</span><h3>קבצים ומחיר</h3><p>מקבלים מחיר מקצועי, מודלי תלת־ממד, משפחות Revit וכרטיסי מפרט.</p></li>
+        <li><span class="n">03</span><h3>הזמנה ולוח זמנים</h3><p>מאשרים כמויות וקובעים יחד זמן אספקה, לפי היקף הפרויקט.</p></li>
+        <li><span class="n">04</span><h3>יציקה ומשלוח</h3><p>כל הגופים של הדגם נוצקים מאותה תבנית ונשלחים לאתר הפרויקט.</p></li>
+      </ol>
+    </section>
+
+    <div class="tr-custom">
+      <h2>התאמה לפרויקט</h2>
+      <p>צריך משהו שלא מופיע בקולקציה? ספרו לנו מה הפרויקט דורש, ונבדוק יחד מה אפשר לעשות.</p>
     </div>
 
     <div class="tr-strip">
